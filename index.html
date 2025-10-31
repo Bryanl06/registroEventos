@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SocialFestMedia</title>
+</head>
+<body>
+    <h1>Registro de eventos</h1>
+
+    <form id="events">
+        <label for="nombre">Nombre</label><br>
+        <input type="text" id="nombre" required><br><br>
+
+        <label for="fecha">Fecha</label><br>
+        <input type="date" id="fecha" name="fecha" required><br><br>
+
+        <label for="hora">Hora</label><br>
+        <input type="time" id="hora" name="hora" required><br><br>
+
+        <button type="submit">Guardar evento</button>
+        <button type="button" id="cancelarB">Cancelar</button>
+    </form>
+    <h2>Eventos Guardados</h2>
+    <ul id="listaEvent"></ul>
+
+    <script src="script.js"></script>
+</body>
+</html>
